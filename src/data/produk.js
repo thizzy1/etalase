@@ -1,14 +1,76 @@
-// CATATAN: file ini pengganti sementara. Ganti dengan src/data/produk.js
-// asli dari bahan-etalase.zip milik pengampu.
-const CDN = 'https://cdn.dummyjson.com/product-images';
-
+// Data contoh untuk Pertemuan 1 dan 2.
+// Strukturnya sama dengan data dari API DummyJSON yang dipakai di Pertemuan 3.
 export const DAFTAR_PRODUK = [
-  { id: 78, title: 'Apple MacBook Pro 14 Inch Space Grey', category: 'laptops', brand: 'Apple', price: 1999.99, discountPercentage: 5, rating: 3.6, stock: 24, warrantyInformation: '2 year warranty', description: 'The MacBook Pro 14 inch in Space Grey is a powerful and sleek laptop, featuring Apple\'s M1 Pro chip for exceptional performance and a stunning Retina display.', thumbnail: `${CDN}/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp` },
-  { id: 88, title: 'Amazon Echo Plus', category: 'mobile-accessories', brand: 'Amazon', price: 99.99, discountPercentage: 5, rating: 5.0, stock: 30, warrantyInformation: '1 year warranty', description: 'The Amazon Echo Plus is a smart speaker with built-in Alexa voice assistant.', thumbnail: `${CDN}/mobile-accessories/amazon-echo-plus/thumbnail.webp` },
-  { id: 100, title: 'Huawei Matebook X Pro', category: 'laptops', brand: 'Huawei', price: 1399.99, discountPercentage: 5, rating: 5.0, stock: 20, warrantyInformation: '1 year warranty', description: 'The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display.', thumbnail: `${CDN}/laptops/huawei-matebook-x-pro/thumbnail.webp` },
-  { id: 120, title: 'Rolex Cellini Date Black Dial', category: 'mens-watches', brand: 'Rolex', price: 8999.99, discountPercentage: 5, rating: 4.5, stock: 5, warrantyInformation: '5 year warranty', description: 'The Rolex Cellini Date with a black dial is an elegant timepiece.', thumbnail: `${CDN}/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp` },
-  { id: 140, title: 'Water', category: 'groceries', brand: '-', price: 0.99, discountPercentage: 2, rating: 4.1, stock: 100, warrantyInformation: 'No warranty', description: 'Bottled drinking water.', thumbnail: `${CDN}/groceries/water/thumbnail.webp` },
-  { id: 150, title: 'Apple iPhone 5s', category: 'smartphones', brand: 'Apple', price: 199.99, discountPercentage: 8, rating: 4.2, stock: 12, warrantyInformation: '1 year warranty', description: 'A classic compact smartphone from Apple.', thumbnail: `${CDN}/smartphones/iphone-5s/thumbnail.webp` },
-  { id: 160, title: 'Beats Flex Wireless Earphones', category: 'mobile-accessories', brand: 'Beats', price: 49.99, discountPercentage: 10, rating: 4.4, stock: 40, warrantyInformation: '1 year warranty', description: 'Lightweight wireless earphones with magnetic earbuds.', thumbnail: `${CDN}/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp` },
-  { id: 170, title: 'Fossil Gen 6 Smartwatch', category: 'mens-watches', brand: 'Fossil', price: 299.99, discountPercentage: 7, rating: 4.0, stock: 18, warrantyInformation: '2 year warranty', description: 'A smartwatch with fitness tracking and notifications.', thumbnail: `${CDN}/mens-watches/fossil-gen-6-smartwatch/thumbnail.webp` },
+  {
+    id: 78,
+    title: 'Apple MacBook Pro 14 Inch Space Grey',
+    category: 'laptops',
+    price: 1999.99,
+    rating: 3.65,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp',
+  },
+  {
+    id: 123,
+    title: 'iPhone 13 Pro',
+    category: 'smartphones',
+    price: 1099.99,
+    rating: 4.12,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp',
+  },
+  {
+    id: 100,
+    title: 'Apple Airpods',
+    category: 'mobile-accessories',
+    price: 129.99,
+    rating: 4.15,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp',
+  },
+  {
+    id: 88,
+    title: 'Nike Air Jordan 1 Red And Black',
+    category: 'mens-shoes',
+    price: 149.99,
+    rating: 4.77,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp',
+  },
+  {
+    id: 6,
+    title: 'Calvin Klein CK One',
+    category: 'fragrances',
+    price: 49.99,
+    rating: 4.37,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp',
+  },
+  {
+    id: 154,
+    title: 'Black Sun Glasses',
+    category: 'sunglasses',
+    price: 29.99,
+    rating: 4.41,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp',
+  },
+  {
+    id: 173,
+    title: "Heshe Women's Leather Bag",
+    category: 'womens-bags',
+    price: 129.99,
+    rating: 4.92,
+    thumbnail:
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+  },
+  {
+    id: 93,
+    title: 'Brown Leather Belt Watch',
+    category: 'mens-watches',
+    price: 89.99,
+    rating: 4.19,
+    thumbnail:
+      'https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp',
+  },
 ];
