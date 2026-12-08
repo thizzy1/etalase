@@ -1,33 +1,28 @@
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import KartuProduk from '@/components/KartuProduk';
 import { WARNA } from '@/constants/warna';
 import { DAFTAR_PRODUK } from '@/data/produk';
 
 export default function Beranda() {
-  const produk = DAFTAR_PRODUK[0];
-
   return (
-    <View style={styles.layar}>
+    <ScrollView style={styles.layar} contentContainerStyle={styles.isi}>
       <Text style={styles.sapaan}>Halo, selamat datang 👋</Text>
       <Text style={styles.judul}>Temukan produk favoritmu</Text>
 
-      <View style={styles.kartu}>
-        <View style={styles.wadahGambar}>
-          <Image
-            source={{ uri: produk.thumbnail }}
-            style={styles.gambar}
-            resizeMode="contain"
-          />
-        </View>
-        <Text>{produk.title}</Text>
-        <Text>${produk.price}</Text>
+      <View style={styles.grid}>
+        {DAFTAR_PRODUK.map((produk) => (
+          <KartuProduk key={produk.id} produk={produk} />
+        ))}
       </View>
-    </View>
+    </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
   layar: {
     flex: 1,
+  },
+  isi: {
     padding: 16,
   },
   sapaan: {
@@ -41,21 +36,9 @@ const styles = StyleSheet.create({
     marginTop: 4,
     marginBottom: 16,
   },
-  kartu: {
-    width: '48%',
-    backgroundColor: WARNA.kartu,
-    borderRadius: 16,
-    marginBottom: 16,
-    boxShadow: '0px 2px 8px rgba(0, 0, 0, 0.08)',
-  },
-  wadahGambar: {
-    backgroundColor: WARNA.latarGambar,
-    borderTopLeftRadius: 16,
-    borderTopRightRadius: 16,
-    padding: 12,
-  },
-  gambar: {
-    width: '100%',
-    aspectRatio: 1,
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
   },
 });
