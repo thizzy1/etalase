@@ -8,6 +8,7 @@ import {
   View,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import BannerPromo from '@/components/BannerPromo';
 import KartuProduk from '@/components/KartuProduk';
 import { WARNA } from '@/constants/warna';
 import { DAFTAR_PRODUK } from '@/data/produk';
@@ -33,6 +34,11 @@ export default function Beranda() {
       <View style={styles.kepala}>
         <Text style={styles.sapaan}>Halo, selamat datang 👋</Text>
         <Text style={styles.judul}>Temukan produk favoritmu</Text>
+
+        <BannerPromo
+          judul="Diskon Akhir Pekan"
+          keterangan="Hemat hingga 30% untuk produk pilihan"
+        />
 
         <View style={styles.kotakCari}>
           <Ionicons name="search" size={20} color={WARNA.teksRedup} />
