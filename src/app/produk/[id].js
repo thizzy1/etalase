@@ -1,10 +1,19 @@
 import { useEffect, useState } from 'react';
-import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import {
+  Dimensions,
+  Image,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { LayarError, LayarMemuat } from '@/components/LayarStatus';
 import { WARNA } from '@/constants/warna';
 import { ambilDetailProduk } from '@/lib/api';
+
+const LEBAR_LAYAR = Dimensions.get('window').width;
 
 export default function DetailProduk() {
   const { id } = useLocalSearchParams();
@@ -40,11 +49,23 @@ export default function DetailProduk() {
   return (
     <ScrollView style={styles.layar} contentContainerStyle={styles.isi}>
       <View style={styles.wadahGambar}>
-        <Image
-          source={{ uri: produk.thumbnail }}
-          style={styles.gambar}
-          resizeMode="contain"
-        />
+        <ScrollView
+          horizontal
+          pagingEnabled
+          showsHorizontalScrollIndicator={false}
+        >
+          {(produk.images?.length ? produk.images : [produk.thumbnail]).map(
+            (foto, indeks) => (
+              <View key={indeks} style={styles.slideGambar}>
+                <Image
+                  source={{ uri: foto }}
+                  style={styles.gambar}
+                  resizeMode="contain"
+                />
+              </View>
+            )
+          )}
+        </ScrollView>
       </View>
 
       <View style={styles.panel}>
@@ -100,6 +121,9 @@ const styles = StyleSheet.create({
     backgroundColor: WARNA.latarGambar,
     paddingTop: 24,
     paddingBottom: 48,
+  },
+  slideGambar: {
+    width: LEBAR_LAYAR,
     alignItems: 'center',
   },
   gambar: {
